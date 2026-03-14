@@ -1,0 +1,16 @@
+.logo {
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 20px;
+  font-weight: bold;
+  margin: 8px 0;
+}
+
+.app-header {
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+}
